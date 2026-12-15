@@ -99,8 +99,9 @@ body {
 .banner-text {
   margin-bottom: 1rem;
 }
+/* made the title larger cause it didnt look right in the last commit */
 .banner-title {
-  font-size: 2rem;
+  font-size: 3rem;
   margin-bottom: 1rem;
   font-weight: bold;
 }
