@@ -65,7 +65,11 @@ body {
   max-width: 1200px; 
   margin: 0 auto;
 }
-
+.logo {
+  width: 100px;
+  height: auto;
+  margin: auto;
+}
 .navigation {
   background-color: #222;
 }
@@ -74,6 +78,7 @@ body {
   display: flex;
   flex-direction: column;
 }
+
 /* added text decoration none to get rid of the underlines */
 .main-nav a {
   display: block;
