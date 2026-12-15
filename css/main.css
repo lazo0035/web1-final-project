@@ -83,3 +83,30 @@ body {
   text-decoration: none;
 }
 
+.banner {
+  background-image: url('../images/main-banner.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 2rem;
+}
+/* had to look up how to make the background transparent (these are the. values emmet suggested)*/
+.banner-content {
+  background-color: rgba(34, 34, 34, 0.8);
+  color: white;
+  padding: 2rem;
+
+}
+.banner-text {
+  margin-bottom: 1rem;
+}
+.banner-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+.banner .contact {
+  display: inline-block;
+  background-color: #c78c06;
+  color:#222;
+  text-decoration: none;
+}
