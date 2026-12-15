@@ -340,44 +340,68 @@ nvm i figured that out */
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     grid-template-areas:
-        "title title title title title title"
-        "digital digital digital marketing marketing marketing"
-        "video video web web print print";
+     "title title title title title title"
+     "digital digital digital marketing marketing marketing"
+     "video video web web print print";
     gap: 1rem;
 }
 /* i couldnt get them to lay in a grid correctly so i refered back to grid template areas */
 .services .title {
-    grid-area: title;
+  grid-area: title;
 }
 .services .digital {
-    grid-area: digital;
+  grid-area: digital;
 }
 .services .marketing {
-    grid-area: marketing;
+  grid-area: marketing;
 }
 .services .video {
-    grid-area: video;
+  grid-area: video;
 }
 .services .web {
-    grid-area: web;
+  grid-area: web;
 }
 .services .print {
-    grid-area: print;
+  grid-area: print;
 }
 /* grid class was a bad day to miss it took forever to realize what it was in the imdac */
 .services img {
-    width: 100%;
-    padding: 0;
+  width: 100%;
+  padding: 0;
 }
 .services p {
-    padding: 1rem;
+  padding: 1rem;
 }
 .services a {
-    display: block;
-    width: 100%;
-    padding: 1rem;
-    text-align: center;
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  text-align: center;
 }
 
- 
+.team {
+ display: flex;
+ flex-direction: column;
+}
+/* placed them in a column first */
+.team-title {
+ width: 100%;
+}
+.team-member {
+ display: flex;
+ padding: 0;
+}
+.team-member-image {
+ width: 50%;
+}
+.team-member-info {
+ width: 50%;
+ padding: 1rem;
+}
+
+.team-member:last-child {
+ flex-direction: row-reverse;
+}
+ /* puts the info and the image in reverse so theyre diagonal
+ had them the wrong way at first */
 
