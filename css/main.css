@@ -312,7 +312,7 @@ nvm i figured that out */
   }
   /* home was hidden behind the logo so i changed it from space-between to space-around */
   .logo {
-    height: 90px;
+    height: 70px;
     width: auto;
     position: absolute;
     top:0;
