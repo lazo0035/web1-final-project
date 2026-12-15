@@ -133,3 +133,63 @@ body {
   margin-bottom: 1rem;
   font-weight: bold;
 }
+/* adding padding to the entire services section */
+.services {
+  padding: 1rem;
+}
+.services h2 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.services article {
+  background-color: #ffe6ac;
+}
+/* forgot to add padding to the images was wondering why it looked goofy */
+.services img {
+  width: 100%;
+  padding: 1rem;
+}
+/* used wtv values emmet suggested and they look fine */
+.services h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 1rem;
+}
+/* used the same things from the banner connent with us button but just changed the colors */
+.services article a {
+  display: inline-block;
+  background-color: #222;
+  color: white;
+  text-decoration: none;
+  padding: 1.5rem;
+}
+/* couldnt find how to add that lil arrow thing in the imdac so imma leave it like this for now and figure it out later.. or not */
+
+.vision {
+  background-image: url('../images/vision.jpg');
+  background-size: cover;
+  padding: 1rem;
+  background-position: center;
+}
+.vision-title {
+  font-size: 2rem;
+  font-weight: bold;
+  padding-bottom: 1rem;
+}
+.vision-content {
+  color: white;
+  padding: 1rem;
+}
+.button-vision {
+  display: inline-block;
+  background-color: #131029;
+  color: white;
+  text-decoration: none;
+  padding: 1.5rem;
+}
+/* not sure what color the learn more button is or how to get that orange outline */
+.vision-text {
+  margin-bottom: 1rem;
+}
+/* needed to add space under the paragrapgh */
+
