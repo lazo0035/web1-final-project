@@ -312,7 +312,7 @@ nvm i figured that out */
   }
   /* home was hidden behind the logo so i changed it from space-between to space-around */
   .logo {
-    height: auto;
+    height: 90px;
     width: auto;
     position: absolute;
     top:0;
@@ -425,6 +425,6 @@ nvm i figured that out */
 .hours {
   width: 100%;
   order: 3;
-}
+} 
 /* had to give each section a flex order cause they wouldnt sit the correct way 
 and i couldnt change the html or it would mess up my mobile mock up */
