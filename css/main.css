@@ -299,3 +299,26 @@ nvm i figured that out */
 /* am i supposed to put the all images taken from unsplash? */
 
 /* mobile part done no for the desktop version,, great. */
+
+@media screen and (min-width: 768px) {
+  .navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+  }
+  .logo {
+    height: 70px;
+    width: 70px;
+    position: absolute;
+    top:0;
+    left: 0;
+  }
+  /* used the code from the css position module*/
+  /* fixing the logo to the top  */
+  .main-nav ul {
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    align-items: center;
+  }
