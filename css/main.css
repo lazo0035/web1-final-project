@@ -193,3 +193,45 @@ body {
 }
 /* needed to add space under the paragrapgh */
 
+.team {
+  padding: 1rem;
+}
+.team-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.team h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 1rem;
+}
+.team h4 {
+  font-size: 1rem;
+  font-weight: bold;
+  border-bottom: 2px solid #c78c06;
+  margin-bottom: 1rem;
+}
+/* is this the correct way to add that lil line? */
+.team-member {
+  background-color: #ffe6ac;
+  padding: 1rem;
+}
+.team-member-image {
+  width: 100%;
+}
+/* padding just like every section on the page */
+.contact {
+  padding: 1rem;
+}
+.contact-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.contact h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
