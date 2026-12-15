@@ -405,3 +405,26 @@ nvm i figured that out */
  /* puts the info and the image in reverse so theyre diagonal
  had them the wrong way at first */
 
+.contact-title {
+  width: 100%;
+}
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+}
+.contact-form { 
+  width: 50%;
+  order: 1;
+  padding-right: 1rem;
+}
+/* padding-right because theres a gap between the two items, if i used gap it made the map move down  */
+.location {
+  width: 50%;
+  order: 2;
+}
+.hours {
+  width: 100%;
+  order: 3;
+}
+/* had to give each section a flex order cause they wouldnt sit the correct way 
+and i couldnt change the html or it would mess up my mobile mock up */
