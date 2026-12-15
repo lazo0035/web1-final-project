@@ -169,7 +169,10 @@ body {
   padding: 1.5rem;
 }
 /* couldnt find how to add that lil arrow thing in the imdac so imma leave it like this for now and figure it out later.. or not */
-
+.services p {
+  margin-bottom: 1rem;
+}
+/* had to add space at the bottom bc it was messing up when i resized the page */
 .vision {
   background-image: url('../images/vision.jpg');
   background-size: cover;
@@ -303,22 +306,78 @@ nvm i figured that out */
 @media screen and (min-width: 768px) {
   .navigation {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     padding: 1rem;
   }
+  /* home was hidden behind the logo so i changed it from space-between to space-around */
   .logo {
-    height: 70px;
-    width: 70px;
+    height: auto;
+    width: auto;
     position: absolute;
     top:0;
     left: 0;
+    padding: 1rem;
   }
-  /* used the code from the css position module*/
-  /* fixing the logo to the top  */
+  /* used the code from the css position module*/ 
   .main-nav ul {
     display: flex;
     flex-direction: row;
     padding: 1rem;
     align-items: center;
   }
+
+  .about-page {
+    flex-direction: row;
+    align-items: center;
+  }
+  .about-image {
+    width: 50%;
+    padding: 1rem;
+  }
+
+  .services {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas:
+        "title title title title title title"
+        "digital digital digital marketing marketing marketing"
+        "video video web web print print";
+    gap: 1rem;
+}
+/* i couldnt get them to lay in a grid correctly so i refered back to grid template areas */
+.services .title {
+    grid-area: title;
+}
+.services .digital {
+    grid-area: digital;
+}
+.services .marketing {
+    grid-area: marketing;
+}
+.services .video {
+    grid-area: video;
+}
+.services .web {
+    grid-area: web;
+}
+.services .print {
+    grid-area: print;
+}
+/* grid class was a bad day to miss it took forever to realize what it was in the imdac */
+.services img {
+    width: 100%;
+    padding: 0;
+}
+.services p {
+    padding: 1rem;
+}
+.services a {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+}
+
+ 
+
