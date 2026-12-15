@@ -104,9 +104,31 @@ body {
   margin-bottom: 1rem;
   font-weight: bold;
 }
+/* 2rem padding looked to big, 1 rem looked to small */
 .banner .contact {
   display: inline-block;
   background-color: #c78c06;
   color:#222;
   text-decoration: none;
+  padding: 1.5rem;
+}
+
+.about {
+  background-color: #ffe6ac;
+  padding: 1rem;
+}
+
+.about-image {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.about-page {
+  display: flex;
+  flex-direction: column;
+}
+.about-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
 }
